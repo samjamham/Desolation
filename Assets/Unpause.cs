@@ -22,5 +22,6 @@ public class Unpause : MonoBehaviour
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
         Player.GetComponent<PlayerInput>().enabled = true;
+        ToolTipSystem.Hide();
     }
 }

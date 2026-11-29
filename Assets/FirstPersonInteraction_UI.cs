@@ -6,7 +6,7 @@ public class FirstPersonInteraction_UI : FirstPersonInteraction
     [SerializeField] protected FirstPersonInteractableUI m_UserInterface;
     [SerializeField] protected GameObject m_Player;
 
-    protected void DisplayUI()
+    protected virtual void DisplayUI()
     {
         m_UserInterface.DisplayUI();
         m_Player.GetComponent<PlayerInput>().enabled = false;

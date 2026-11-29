@@ -51,7 +51,7 @@ public class StorageManager : MonoBehaviour
 
         }
     }
-    private bool RemoveItem(Item item)
+    public  bool RemoveItem(Item item)
     {
         m_Items[item]--;
         if (m_Items[item] == 0)
