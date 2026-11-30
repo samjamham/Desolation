@@ -10,6 +10,15 @@ public class BarrierInteraction : FirstPersonInteraction
     [SerializeField] StorageManager m_StorageManager;
     [SerializeField] List<Craftable.kvp> m_ReqItems;
     [SerializeField] BarrierWorldUI m_BarrierUI;
+    [SerializeField] bool IsOpen;
+
+    private void Start()
+    {
+        if (IsOpen)
+        {
+            OpenBarrier();
+        }
+    }
     public override void Interact()
     {
         foreach (Craftable.kvp item in m_ReqItems)
@@ -32,11 +41,7 @@ public class BarrierInteraction : FirstPersonInteraction
         //////////////////////////////////////
 
         Debug.Log("Hello");
-        m_Door.enabled = false;
-        m_Collider.enabled = false;
-        SetInteract(false);
-        m_BarrierUI.HideUI();
-        this.enabled = false;
+        OpenBarrier();
     }
 
     public override void OnCandidateInteractable(bool value)
@@ -50,5 +55,14 @@ public class BarrierInteraction : FirstPersonInteraction
             m_BarrierUI.HideUI();
         }
         
+    }
+
+    public void OpenBarrier()
+    {
+        m_Door.enabled = false;
+        m_Collider.enabled = false;
+        SetInteract(false);
+        m_BarrierUI.HideUI();
+        this.enabled = false;
     }
 }

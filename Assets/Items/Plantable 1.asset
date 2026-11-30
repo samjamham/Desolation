@@ -15,5 +15,5 @@ MonoBehaviour:
   ID: 400
   m_Sprite: {fileID: -1886248178, guid: ac5eee10ad7bf2145a81661976a81730, type: 3}
   m_Weight: 0
-  m_HavestResult: {fileID: 11400000, guid: 5a1d4ec6e64255e4f89c7a39496a6534, type: 2}
+  m_HavestResult: {fileID: 11400000, guid: 85296beca3b112849a20a5dc7ef8677f, type: 2}
   m_GrowTime: 3
