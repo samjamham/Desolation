@@ -1,11 +1,11 @@
 ◯ - Added / Semi Added | ⛌ - Will add | ? - Might add
 
-◯	Scry room
-⛌	Personal Chambers
-◯	Pantry
-◯	Crafting
-◯	Storage
-◯	Water purifier
+◯	Scry room - ◯ Just for the Map
+◯	Personal Chambers - ◯ Bed for cycle progression, ⛌ journal for saving
+◯	Pantry - ⛌ Able to view the food (and do what?)
+◯	Crafting - ◯ Multiple stations for diffrent crafting recipes, ? blueprints to expand craftables list
+◯	Storage - ◯ Can view whats in storage, ? UI for inspecting each item 
+◯	Water purifier - ◯ 
 ⛌	Bedroom(s)
 ⛌	Garden / Greenhouse
 ?	Research
@@ -15,8 +15,8 @@
 ----------------------------------------------------------------------------
 
 
-
 XCOM
+‾‾‾‾
 Mission control - ScryRoom
 Situation Room - ???
 Engineering - Crafting
@@ -40,3 +40,20 @@ Hyperwave Relay			- Better Previews
 Gollop Chamber			- ??
 Cybernetics Lab			- Magic powers 2?
 Genetics Lab			- Even more Magic powers?
+
+
+----------------------------------------------------------------------------
+
+
+Darkest Dungeon 
+‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+Abbey - ???
+Ancestor's memoirs - journal in personal chambers 
+Blacksmith - crafting
+graveyard - MAYBE? view dead Dwellers
+guild - MAYBE? level up Dwellers 
+Nomad wagon - purchaseable items
+Sanitarium - MAYBE?
+Stage coach - New Dwellers 
+Survivalist - MAYBE? level up Dwellers 
+Tavern - ???
