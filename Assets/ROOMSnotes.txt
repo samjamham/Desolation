@@ -1,15 +1,16 @@
 ◯ - Added / Semi Added | ⛌ - Will add | ? - Might add
 
-◯	Scry room - ◯ Just for the Map
-◯	Personal Chambers - ◯ Bed for cycle progression, ⛌ journal for saving
-◯	Pantry - ⛌ Able to view the food (and do what?)
-◯	Crafting - ◯ Multiple stations for diffrent crafting recipes, ? blueprints to expand craftables list
-◯	Storage - ◯ Can view whats in storage, ? UI for inspecting each item 
-◯	Water purifier - ◯ 
-⛌	Bedroom(s)
-⛌	Garden / Greenhouse
-?	Research
-?	Barracks
+◯	Scry room				- ◯ Just for the Map
+◯	Personal Chambers		- ◯ Bed for cycle progression, ⛌ Journal for saving
+⛌	Pantry					- ⛌ Able to view the food (and do what?)
+◯	Crafting				- ◯ Multiple stations for diffrent crafting recipes, ? Blueprints to expand craftables list
+◯	Storage					- ◯ Can view whats in storage, ? UI for inspecting each item 
+◯	Water purifier			- ◯ Tainted water turns into pure water
+◯	Library					- ⛌ A place to view lore you have discoverd 
+⛌	Bedroom(s)				- ⛌ A place to interact with the Dwellers
+⛌	Garden / Greenhouse		- ◯ A place to grow seeds into non-scavangeable items
+?	Research				- ? 
+?	Barracks				- ? How does this differ from bedrooms?
 
 
 ----------------------------------------------------------------------------
@@ -17,27 +18,27 @@
 
 XCOM
 ‾‾‾‾
-Mission control - ScryRoom
-Situation Room - ???
-Engineering - Crafting
-Research Labs - Research
-Barracks - Barracks
-Hanger - ???
-
+Mission control			- ScryRoom
+Situation Room			- ???
+Engineering				- Crafting
+Research Labs			- Research
+Barracks				- Barracks
+Hanger					- ???
+-------------------------
 Access Lifts			- Probs not needed / stairs
 Power Generator			- Solar shield?
 Thermo Generator		- ""
 Elerium Generator		- ""
 Satellite Uplink		- Unlocking more map?
 Satellite Nexus			- ""
-Laboratory				- ??
+Laboratory				- ???
 Alien Containment		- Dustling research?
-Workshop				- ??
+Workshop				- ???
 Foundry					- Projects
 Officer Training School	- Levelling up
 Psionic Labs			- Magic powers
 Hyperwave Relay			- Better Previews
-Gollop Chamber			- ??
+Gollop Chamber			- ???
 Cybernetics Lab			- Magic powers 2?
 Genetics Lab			- Even more Magic powers?
 
@@ -47,13 +48,13 @@ Genetics Lab			- Even more Magic powers?
 
 Darkest Dungeon 
 ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
-Abbey - ???
-Ancestor's memoirs - journal in personal chambers 
-Blacksmith - crafting
-graveyard - MAYBE? view dead Dwellers
-guild - MAYBE? level up Dwellers 
-Nomad wagon - purchaseable items
-Sanitarium - MAYBE?
-Stage coach - New Dwellers 
-Survivalist - MAYBE? level up Dwellers 
-Tavern - ???
+Abbey					- ???
+Ancestor's memoirs		- journal in personal chambers 
+Blacksmith				- crafting
+graveyard				- MAYBE? view dead Dwellers
+guild					- MAYBE? level up Dwellers 
+Nomad wagon				- purchaseable items
+Sanitarium				- MAYBE?
+Stage coach				- New Dwellers 
+Survivalist				- MAYBE? level up Dwellers 
+Tavern					- ???
