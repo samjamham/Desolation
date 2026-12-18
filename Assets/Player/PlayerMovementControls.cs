@@ -39,6 +39,7 @@ public class PlayerMovementControls : MonoBehaviour
 
     private void FixedUpdate()
     {
+        
         Vector3 MoveDirection = new Vector3(0, 0, 0);
         xzVelocity = this.transform.forward * moveInput.y + this.transform.right * moveInput.x;
         xzVelocity *= IsSprinting;
@@ -54,6 +55,10 @@ public class PlayerMovementControls : MonoBehaviour
 
         myCharacterController.Move(MoveDirection);
 
+        if ((myCharacterController.collisionFlags & CollisionFlags.Above) != 0)
+        {
+            yVelocity = MathF.Min(0, yVelocity);
+        }
         if (!myCharacterController.isGrounded)
             yVelocity += Gravity;
         else
@@ -68,7 +73,7 @@ public class PlayerMovementControls : MonoBehaviour
     void OnMove(InputValue value)
     {
         moveInput = value.Get<Vector2>();
-        moveInput *= speedModifier;
+        moveInput *= speedModifier * 0.1f;
     }
 
     void OnJump(InputValue value)

@@ -75,7 +75,7 @@ Material:
     - _CloudRotationY: 180
     - _CloudScale: 2
     - _CloudSeed: 0
-    - _CloudSoftness: 0.5
+    - _CloudSoftness: 0.2
     - _CloudSpeed: 0.05
     - _Cutoff: 0.5
     - _DetailNormalMapScale: 1
@@ -87,7 +87,7 @@ Material:
     - _Glossiness: 0.5
     - _GlossyReflections: 1
     - _HorizonFogDensity: 0.85
-    - _HorizonHeight: 0
+    - _HorizonHeight: -0.157
     - _HorizonSharpness: 0.5
     - _Metallic: 0
     - _Mode: 0
