@@ -21,20 +21,20 @@ public class Structs
     [Serializable]
     public struct DwellerStats
     {
-        [Range(0, 100)] public float m_Stat_DangerCounter;
-        public int m_Stat2;
-        public int m_Stat3;
-        public int m_Stat4;
-        public int m_Stat5;
-        public int m_Stat6;
+        [Range(0, 100)] public int stat_Health;
+        [Range(0, 100)] public float stat_DangerCounter;
+        [Range(0, 100)] public int stat_Perception;
+        [Range(0, 100)] public int stat_CarryCapacity;
+        [Range(0, 100)] public int m_Stat5;
+        [Range(0, 100)] public int m_Stat6;
 
         public static DwellerStats operator +(DwellerStats A, DwellerStats B)
         {
             DwellerStats C = new DwellerStats();
-            C.m_Stat_DangerCounter = A.m_Stat_DangerCounter + B.m_Stat_DangerCounter;
-            C.m_Stat2 = A.m_Stat2 + B.m_Stat2;
-            C.m_Stat3 = A.m_Stat3 + B.m_Stat3;
-            C.m_Stat4 = A.m_Stat4 + B.m_Stat4;
+            C.stat_Health = A.stat_Health + B.stat_Health;
+            C.stat_DangerCounter = A.stat_DangerCounter + B.stat_DangerCounter;
+            C.stat_Perception = A.stat_Perception + B.stat_Perception;            
+            C.stat_CarryCapacity = A.stat_CarryCapacity + B.stat_CarryCapacity;
             C.m_Stat5 = A.m_Stat5 + B.m_Stat5;
             C.m_Stat6 = A.m_Stat6 + B.m_Stat6;
 
