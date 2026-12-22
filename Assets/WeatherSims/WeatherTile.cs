@@ -1,17 +1,19 @@
+using System;
 using UnityEngine;
 using UnityEngine.UI;
 
 public class WeatherTile : MonoBehaviour
 {
-    struct WeatherValues
+    [Serializable] public struct WeatherValues
     {
-        float Value;
-        float Offset;
-        int OffsetDuration; 
+        public float Value;
+        public float Offset;
+        public int OffsetDuration; 
     }
-    WeatherValues Heat;
-    WeatherValues Percipitation;
+    public WeatherValues m_Heat;
+    public WeatherValues m_Percipitation;
 
+    /*
     public float m_HeatValue;
     public float m_HeatOffset;
     public int m_HeatOffsetDuration;
@@ -19,20 +21,20 @@ public class WeatherTile : MonoBehaviour
     public float m_PercipValue;
     public float m_PercipOffset;
     public int m_PercipOffsetDuration;
-
+    */
 
     public Image m_Image;
 
 
     private void Start()
     {
-        m_HeatValue = Random.Range(0f, 100f);
-        m_PercipValue = Random.Range(0f, 100f);
+        m_Heat.Value = UnityEngine.Random.Range(0f, 100f);
+        m_Percipitation.Value = UnityEngine.Random.Range(0f, 100f);
         SetValueVisual();
     }
     public void SetValueVisual()
     {
-        m_Image.color = new Color(m_HeatValue / 100f, m_PercipValue / 100f, 0.5f);
+        m_Image.color = new Color(m_Heat.Value / 100f, m_Percipitation.Value / 100f, 0.5f);
     }public void SetValueVisual(Color C)
     {
         m_Image.color = C;
